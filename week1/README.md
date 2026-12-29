@@ -8,7 +8,7 @@
 
 ## What this project is
 
-The brief asks for a worked example of how the accuracy of a diagnostic test is measured: a confusion matrix, ROC curves and false positive rates. This repository is that work, done on a public dataset. Two simple classifiers are trained and compared, and their mistakes are examined rather than only their hit rate.
+The brief asks for a worked example of how the accuracy of a diagnostic test is measured: a confusion matrix, ROC curves and false positive rates. This folder is that work, done on a public dataset. Two simple classifiers are trained and compared, and their mistakes are examined rather than only their hit rate.
 
 This is a demonstration, not a diagnosis tool. Nothing here is validated for clinical use and nothing in it is a medical claim. The data is a public teaching dataset, not patient data from a screening programme.
 
@@ -64,7 +64,7 @@ Both models above were scored at one fixed threshold, 0.5. The ROC curve asks th
 - This is one dataset from one source, with clean measurements. Real screening data is messier, the share of malignant cases is far lower, and the images come from different scanners and different people.
 - These rates describe how two models behave on this data. They say nothing about whether a test like this would help real patients.
 
-## What is in this repository
+## What is in this folder
 
 | File | What it is |
 | --- | --- |
